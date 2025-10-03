@@ -1,0 +1,9 @@
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.dependencies]
+python ="^3.12"
+fastapi = "^0.118.0"
+unicorn = {extras = ["standart"], version = "^2.1.4"}
+pydantic = {extras = ["email"], version = "^2.11.9"}
+pydantic-settings = "^2.11.0"
