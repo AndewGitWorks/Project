@@ -1,0 +1,29 @@
+header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  background-color: antiquewhite;
+  padding: 20px 40px;
+}
+header nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 42px;
+  font-size: 24px;
+}
+header nav .headerNavElem {
+  color: whitesmoke;
+  background-color: purple;
+  padding: 12px;
+}
+header nav .headerNavElem:hover {
+  color: blue;
+  background-color: navy;
+}
+header .headerAddRecipe {
+  background-color: red;
+  color: white;
+  padding: 12px;
+  font-size: 32px;
+}/*# sourceMappingURL=header.css.map */
