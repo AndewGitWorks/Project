@@ -1,12 +1,14 @@
 import '../styles/header/header.css'
 import { Link } from 'react-router'
-import FoodImage from '/public/vite.svg'
+import FoodImage from '/public/recipeBook1.png'
 
 function Header(){
     return (
         <div>
             <header>
-                <img src={FoodImage} alt="" />
+                <Link to="/">
+                    <img src={FoodImage} alt="" />
+                </Link>
                 <nav>
                     <Link to='/' className={"headerNavElem"}>Главная</Link>
                     <Link to='/about' className={"headerNavElem"}>О чем-то</Link>
@@ -14,7 +16,7 @@ function Header(){
                 </nav>
                 <Link to='/appendRecipe' className={"headerAddRecipe"}>
                     Добавить рецепт
-                    <img src="" alt="" />
+                    {/* <img src="" alt="" /> */}
                 </Link>
             </header>
         </div>

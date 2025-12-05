@@ -6,6 +6,10 @@ header {
   background-color: antiquewhite;
   padding: 20px 40px;
 }
+header img {
+  width: 100%;
+  max-width: 100px;
+}
 header nav {
   display: flex;
   justify-content: space-between;
@@ -13,17 +17,27 @@ header nav {
   font-size: 24px;
 }
 header nav .headerNavElem {
-  color: whitesmoke;
-  background-color: purple;
+  color: darkorange;
   padding: 12px;
+  transition: ease-in-out 0.3s;
+  font-weight: 700;
 }
 header nav .headerNavElem:hover {
-  color: blue;
-  background-color: navy;
+  color: chocolate;
+  transform: scale(1.2);
+  text-decoration: none;
 }
 header .headerAddRecipe {
-  background-color: red;
-  color: white;
+  color: lightcoral;
   padding: 12px;
   font-size: 32px;
+  font-weight: 600;
+  transition: ease-in-out 0.3s;
+}
+header .headerAddRecipe:hover {
+  color: coral;
+  padding: 12px;
+  font-size: 32px;
+  font-weight: 600;
+  transform: scale(1.1);
 }/*# sourceMappingURL=header.css.map */

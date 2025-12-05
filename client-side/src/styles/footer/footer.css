@@ -1,1 +1,24 @@
-/*# sourceMappingURL=footer.css.map */
+footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+footer div ul {
+  display: flex;
+  flex-direction: column;
+}
+footer div ul li {
+  list-style-type: decimal;
+}
+footer div .footer_list {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 5vw;
+}
+footer div .footer_list .footerListElement {
+  font-weight: 500;
+  font-size: 24px;
+  color: darkorange;
+}/*# sourceMappingURL=footer.css.map */

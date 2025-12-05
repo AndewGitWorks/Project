@@ -1,7 +1,7 @@
 // import 'tailwindcss'
 
-import { Footer } from "./components/Footer"
-import { Header } from "./components/header"
+import { Footer } from "../components/Footer"
+import { Header } from "../components/header"
 
 function About(){
     return(

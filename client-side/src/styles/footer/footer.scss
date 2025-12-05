@@ -1,0 +1,32 @@
+footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    padding: 20px 40px;
+
+    div{
+        ul{
+            display: flex;
+            flex-direction: column;
+
+            li{
+                list-style-type:decimal;
+            }
+        }
+
+        .footer_list{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            gap: calc(100vw - 95vw);
+
+            
+            .footerListElement{
+                font-weight: 500;
+                font-size: 24px;
+                color: darkorange;
+            }
+        }
+    }
+}
